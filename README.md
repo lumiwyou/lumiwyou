@@ -1,4 +1,4 @@
-<img src="banner.jpg" width="100%">
+<img src="cat.jpg">
 
 # ✨ Hello!
 My name is Lumi and I am a fullstack developer. In my spare time I hack away at niche projects, some of which you may find here. I reside in Stockholm and study at Chas Academy (2026-).
