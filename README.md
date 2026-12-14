@@ -6,4 +6,4 @@ My name is Lumi and I am a fullstack developer. In my spare time I hack away at 
 ![badge](https://img.shields.io/badge/Code-C/C++_|_JavaScript_|_Python-lightblue)
 ![badge](https://img.shields.io/badge/OS-Linux-blue)
 ![badge](https://img.shields.io/badge/Food-Sushi-red)
-![badge](https://img.shields.io/badge/Location-Sweden-lightyellow)
+![badge](https://img.shields.io/badge/Location-Sweden-yellow)
